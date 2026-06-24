@@ -1,0 +1,10 @@
+scapy
+pandas
+numpy
+scikit-learn
+joblib
+rich
+matplotlib
+requests
+python-dotenv
+PyQt5
